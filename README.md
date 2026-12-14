@@ -1,5 +1,9 @@
+<p align="center">
+  <img src="./assets/backdrop-v12.svg" alt="Workspace Top Bar" width="100%">
+</p>
+
 <p align="right">
-  <img src="./assets/yin-yang.gif?v=11" alt="Yin Yang" width="54" height="54">
+  <img src="./assets/yin-yang.gif?v=12" alt="Yin Yang" width="54" height="54">
 </p>
 
 <p align="center">
