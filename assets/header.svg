@@ -14,11 +14,8 @@
   <!-- Outer Frame -->
   <rect x="1" y="1" width="838" height="162" rx="18" fill="url(#surface)" stroke="#CBD5E1" stroke-width="1.2"/>
 
-  <!-- Subtle Geometric Grid Accent -->
-  <circle cx="778" cy="54" r="34" fill="#0F766E" fill-opacity="0.06"/>
-  <rect x="752" y="28" width="52" height="52" rx="15" fill="#FFFFFF" fill-opacity="0.85" stroke="#94A3B8" stroke-opacity="0.5"/>
-  <circle cx="778" cy="54" r="7" fill="url(#glow)"/>
-  <path d="M778 35V43M778 65V73M759 54H767M789 54H797" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Reserved space on top-right for yin-yang.gif -->
+  <rect x="752" y="28" width="52" height="52" rx="15" fill="#F8FAFC" fill-opacity="0.4" stroke="#CBD5E1" stroke-dasharray="4 4"/>
 
   <!-- Status Tag -->
   <rect x="28" y="22" width="166" height="22" rx="11" fill="#F1F5F9" stroke="#E2E8F0"/>
