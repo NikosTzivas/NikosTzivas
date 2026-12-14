@@ -1,0 +1,38 @@
+<svg width="840" height="156" viewBox="0 0 840 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroGrad" x1="0" y1="0" x2="840" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF2F8"/>
+      <stop offset="38%" stop-color="#EEF2FF"/>
+      <stop offset="72%" stop-color="#ECFEFF"/>
+      <stop offset="100%" stop-color="#FEFCE8"/>
+    </linearGradient>
+    <radialGradient id="roseGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(80 20) scale(260 130)">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 130) scale(260 130)">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="154" rx="18" fill="url(#heroGrad)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1" y="1" width="838" height="154" rx="18" fill="url(#roseGlow)"/>
+  <rect x="1" y="1" width="838" height="154" rx="18" fill="url(#cyanGlow)"/>
+
+  <rect x="28" y="22" width="142" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.85" stroke="#E2E8F0"/>
+  <circle cx="41" cy="33" r="4" fill="#EC4899"/>
+  <text x="53" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#1E293B">SYSTEMS · ATHENS</text>
+
+  <text x="28" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="700" letter-spacing="-0.4" fill="#0F172A">Nikos Tzivas</text>
+  <text x="28" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="500" fill="#334155">Informatics &amp; Telematics · Harokopio University of Athens — building clean tools &amp; sharp interfaces.</text>
+
+  <rect x="28" y="118" width="118" height="24" rx="12" fill="#0F172A"/>
+  <text x="87" y="134" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#F8FAFC">Architecture First</text>
+
+  <rect x="154" y="118" width="106" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.9" stroke="#CBD5E1"/>
+  <text x="207" y="134" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#1E293B">Calm Interfaces</text>
+
+  <rect x="268" y="118" width="114" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.9" stroke="#CBD5E1"/>
+  <text x="325" y="134" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#1E293B">Fast Execution</text>
+</svg>

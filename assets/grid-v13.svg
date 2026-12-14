@@ -1,43 +1,43 @@
 <svg width="840" height="224" viewBox="0 0 840 224" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="c1" x1="0" y1="0" x2="408" y2="102" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#ECFDF5"/>
-    </linearGradient>
-    <linearGradient id="c2" x1="431" y1="0" x2="839" y2="102" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#EFF6FF"/>
-    </linearGradient>
-    <linearGradient id="c3" x1="0" y1="121" x2="408" y2="223" gradientUnits="userSpaceOnUse">
+    <linearGradient id="g1" x1="0" y1="0" x2="408" y2="102" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF"/>
       <stop offset="100%" stop-color="#FDF2F8"/>
     </linearGradient>
-    <linearGradient id="c4" x1="431" y1="121" x2="839" y2="223" gradientUnits="userSpaceOnUse">
+    <linearGradient id="g2" x1="431" y1="0" x2="839" y2="102" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF"/>
       <stop offset="100%" stop-color="#EEF2FF"/>
     </linearGradient>
+    <linearGradient id="g3" x1="0" y1="121" x2="408" y2="223" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#ECFEFF"/>
+    </linearGradient>
+    <linearGradient id="g4" x1="431" y1="121" x2="839" y2="223" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FEFCE8"/>
+    </linearGradient>
   </defs>
 
-  <rect x="1" y="1" width="408" height="102" rx="16" fill="url(#c1)" stroke="#CBD5E1" stroke-width="1.2"/>
-  <text x="20" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#0F766E">01 / ARCHITECTURE</text>
+  <rect x="1" y="1" width="408" height="102" rx="16" fill="url(#g1)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="20" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#DB2777">01 / ARCHITECTURE</text>
   <text x="20" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0F172A">Deconstruct before building</text>
   <text x="20" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">Clear boundaries, predictable state, and zero bloat.</text>
   <text x="20" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">Every piece earns its place in the flow.</text>
 
-  <rect x="431" y="1" width="408" height="102" rx="16" fill="url(#c2)" stroke="#CBD5E1" stroke-width="1.2"/>
-  <text x="450" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#2563EB">02 / INTERFACE</text>
+  <rect x="431" y="1" width="408" height="102" rx="16" fill="url(#g2)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="450" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#4F46E5">02 / INTERFACE</text>
   <text x="450" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0F172A">Tactile, quiet workspaces</text>
   <text x="450" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">Crisp spacing, subtle glass/border depth, and</text>
   <text x="450" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">controls that feel immediate rather than loud.</text>
 
-  <rect x="1" y="121" width="408" height="102" rx="16" fill="url(#c3)" stroke="#CBD5E1" stroke-width="1.2"/>
-  <text x="20" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#DB2777">03 / AUTOMATION</text>
+  <rect x="1" y="121" width="408" height="102" rx="16" fill="url(#g3)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="20" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#0891B2">03 / AUTOMATION</text>
   <text x="20" y="173" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0F172A">Repeat less, ship more</text>
   <text x="20" y="195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">Turn repetitive workflows into dependable tools</text>
   <text x="20" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">with clear feedback and simple recovery paths.</text>
 
-  <rect x="431" y="121" width="408" height="102" rx="16" fill="url(#c4)" stroke="#CBD5E1" stroke-width="1.2"/>
-  <text x="450" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#4F46E5">04 / SIGNAL</text>
+  <rect x="431" y="121" width="408" height="102" rx="16" fill="url(#g4)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="450" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#B45309">04 / SIGNAL</text>
   <text x="450" y="173" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0F172A">Systems, markets &amp; craft</text>
   <text x="450" y="195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">Driven by curiosity, discipline, and real utility.</text>
   <text x="450" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">Direct line · tzivasnik@gmail.com</text>
