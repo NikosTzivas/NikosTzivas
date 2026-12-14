@@ -1,0 +1,35 @@
+<svg width="840" height="230" viewBox="0 0 840 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Card 1: Backup Drop -->
+  <rect x="1" y="1" width="408" height="106" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="18" y="18" width="10" height="10" rx="3" fill="#14B8A6"/>
+  <text x="36" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0F172A">backup-drop</text>
+  <rect x="328" y="14" width="64" height="20" rx="10" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="360" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#0F766E">Python</text>
+  <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">Desktop app sending files &amp; folders to Telegram</text>
+  <text x="18" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">via drag-and-drop or scheduled backups.</text>
+
+  <!-- Card 2: tzini-charts -->
+  <rect x="431" y="1" width="408" height="106" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="448" y="18" width="10" height="10" rx="3" fill="#0EA5E9"/>
+  <text x="466" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0F172A">tzini-charts</text>
+  <rect x="738" y="14" width="84" height="20" rx="10" fill="#F0F9FF" stroke="#BAE6FD"/>
+  <text x="780" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#0369A1">TypeScript</text>
+  <text x="448" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">Interactive charting &amp; workspace interface with</text>
+  <text x="448" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">custom symbol pickers, dialogs &amp; responsive bars.</text>
+
+  <!-- Card 3: black-boxes -->
+  <rect x="1" y="123" width="408" height="106" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="18" y="140" width="10" height="10" rx="3" fill="#F97316"/>
+  <text x="36" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0F172A">black-boxes</text>
+  <rect x="336" y="136" width="56" height="20" rx="10" fill="#FFF7ED" stroke="#FED7AA"/>
+  <text x="364" y="149" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#C2410C">Swift</text>
+  <text x="18" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">Native macOS utility built in Swift with clean</text>
+  <text x="18" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">system integration and lightweight footprint.</text>
+
+  <!-- Card 4: Focus & Contact -->
+  <rect x="431" y="123" width="408" height="106" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="448" y="140" width="10" height="10" rx="3" fill="#6366F1"/>
+  <text x="466" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0F172A">Current Focus</text>
+  <text x="448" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">Desktop tools, minimal workspace interfaces,</text>
+  <text x="448" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">automation utilities · tzivasnik@gmail.com</text>
+</svg>
