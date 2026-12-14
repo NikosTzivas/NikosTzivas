@@ -1,0 +1,25 @@
+<svg width="840" height="220" viewBox="0 0 840 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="408" height="100" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="20" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#64748B">01 / ARCHITECTURE</text>
+  <text x="20" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0F172A">Deconstruct before building</text>
+  <text x="20" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">Clear boundaries, predictable state, and zero bloat.</text>
+  <text x="20" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">Every piece earns its place in the flow.</text>
+
+  <rect x="431" y="1" width="408" height="100" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="450" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#64748B">02 / INTERFACE</text>
+  <text x="450" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0F172A">Tactile, quiet workspaces</text>
+  <text x="450" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">Crisp spacing, subtle border depth, and controls</text>
+  <text x="450" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">that feel immediate rather than loud.</text>
+
+  <rect x="1" y="119" width="408" height="100" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="20" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#64748B">03 / AUTOMATION</text>
+  <text x="20" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0F172A">Repeat less, ship more</text>
+  <text x="20" y="191" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">Turn repetitive workflows into dependable tools</text>
+  <text x="20" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">with clear feedback and simple recovery paths.</text>
+
+  <rect x="431" y="119" width="408" height="100" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="450" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#64748B">04 / FOCUS</text>
+  <text x="450" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0F172A">Practical engineering &amp; craft</text>
+  <text x="450" y="191" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">Focused on real utility and clean execution.</text>
+  <text x="450" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#475569">tzivasnik@gmail.com</text>
+</svg>
