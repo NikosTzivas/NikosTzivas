@@ -1,13 +1,13 @@
 <p align="right">
-  <img src="./assets/yin-yang.gif?v=7" alt="Yin Yang" width="54" height="54">
+  <img src="./assets/yin-yang.gif?v=8" alt="Yin Yang" width="54" height="54">
 </p>
 
 <p align="center">
-  <img src="./assets/header.svg?v=7" alt="Nikos Tzivas" width="100%">
+  <img src="./assets/header.svg?v=8" alt="Nikos Tzivas" width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/studio-grid.svg?v=7" alt="Principles & Craft" width="100%">
+  <img src="./assets/studio-grid.svg?v=8" alt="Principles & Craft" width="100%">
 </p>
 
 <p align="center">
