@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/header.svg?v=9" alt="Nikos Tzivas" width="100%">
+  <img src="./assets/banner-v10.svg" alt="Nikos Tzivas" width="100%">
 </p>
 
 <p align="center">
