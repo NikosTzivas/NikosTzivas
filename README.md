@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/cards.svg?v=2" alt="Public Projects Workspace Grid" width="100%">
+  <img src="./assets/public-cards.svg" alt="Public Projects Workspace Grid" width="100%">
 </p>
 
 <p align="center">
